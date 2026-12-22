@@ -27,7 +27,7 @@ dev = ["pytest>=8", "ruff>=0.8"]
 reportregent = "reportregent.cli:main"
 
 [project.urls]
-Homepage = "https://airunsondata.com/products/reportregent/"
+Homepage = "https://airunsondata.com/projects/reportregent/"
 Source = "https://github.com/AIRunsOnData/reportregent"
 
 [tool.hatch.build.targets.wheel]
