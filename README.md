@@ -6,7 +6,7 @@ Connect a warehouse, and ReportRegent learns how the data is already used, draft
 tests every change, delivers the right numbers to the right people, and keeps a record of
 everything it published.
 
-> **Status: planning (v0.0.1).** The repository structure is in place; the product is being built.
+> **Status: planning (v0.0.2).** The repository structure is in place; the project is being built.
 > Nothing below is released yet.
 
 ## Planned
